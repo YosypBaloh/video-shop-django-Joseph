@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+<div class="form-section container">
+    <h2>Regisztráció az oldalon</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form }}
+        <button type="submit" class="btn btn-outline-warning">Regisztrálok</button>
+    </form>
+    <hr>
+    Már regisztrált? <a href="{% url 'user' %}">Bejelentkezés a fiókba</a>
+</div>
+{% endblock main %}

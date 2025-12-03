@@ -1,0 +1,30 @@
+{%  extends 'layout.html' %}
+
+{%  block main %}
+<div class ="presentation container">
+    <img src="https://i0.wp.com/dennis7dees.com/wp-content/uploads/2021/04/pruning-basics.jpg?resize=1080%2C675&ssl=1">
+    <h2>Szeretne megtanulni metszeni?</h2>
+    <p>Itt nagyszerű kurzusokat talál különböző gyümölcstermők és virágok metszséséről és növényvédelméről!</p>
+</div>
+
+
+
+<div class='courses container'>
+    {% for el in courses %}
+    <div class="course">
+        {% if el.image %}
+        <img src="{{  el.image.url  }}" alt="{{ el.title }}">
+        {%  else  %}
+        <img src="/pictures/default.png" alt="{{ el.title }}">
+        {% endif %}
+
+        <h3>{{ el.title }}</h3>
+
+
+
+        <a href="{{ el.get_absolute_url }}">Kurzus megtekintése</a>
+    </div>
+
+    {% endfor %}
+</div>
+{% endblock %}

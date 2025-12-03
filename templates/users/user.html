@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+<div class="form-section container">
+<h2>Bejelentkezés</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form }}
+        <button class="btn btn-outline-warning" type="submit">Bejelentkezés</button>
+        </form>
+        <hr>
+        <p>Elfelejtette a jelszavát? <a href="{% url 'pass-reset' %}">Új jelszó kérése</a></p>
+</div>
+{% endblock main %}

@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+
+}
+
+
+html {
+    min-height: 100%; 
+    background: #85BB65; 
+}
+
+body {
+    min-height: 100vh; 
+    display:flex;
+    flex-direction: column;
+    background: #85BB65;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+a {
+    transition: transform 500ms ease;
+    display: inline-block;
+    padding: 10px 12px;
+    border-radius: 5px;
+    background: #13500f ;
+    color: #fff;
+    margin-top: 15px;
+}
+
+header nav a:hover {
+    transform: scale(1.1);
+}
+
+.container {
+    width: 1258px;
+    margin: 0 auto;
+}
+
+header.container {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+header .logo{
+    color: #222;
+    font-weight: 600;
+    font-size: 25px;
+}
+
+header nav a {
+    margin-left: 15px;
+}
+
+.courses{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.courses .course {
+    background:#3db42e;
+    padding: 20px;
+    box-sizing: border-box;
+    width: 30%;
+    color: #fff;
+}
+
+.courses .course img {
+    width: 100%;
+}
+
+.courses .course h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.courses .course a {
+    display: inline-block;
+    padding: 10px 12px;
+    border-radius: 5px;
+    background: #13500f ;
+    color: #fff;
+    transition: transform 500ms ease;
+}
+
+.courses .course a:hover {
+    transform: scale(1.1);
+}
+
+.courses ul {
+    width: 90%;
+    line-height: 170%;
+    margin-left: 7%;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.aside {width:560px}
+.aside p {margin: 20px 0;}
+
+.presentation {
+    background: #13500f;
+    padding: 50px;
+    height: 250px;
+    box-sizing: border-box;
+    margin-bottom: 70px;
+}
+
+.presentation h2 {
+    color: #fff;
+    font-size: 35px;
+    padding-top: 40px;
+}
+
+.presentation p {
+    color: whitesmoke;
+    font-size: 16px;
+    padding-top: 6px;
+    max-width: 380px;
+}
+
+.presentation img {
+    float: right;
+    width: 350px;
+    position: relative;
+    bottom: 35px;
+}
+
+
+footer {
+    margin-top: 50px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
