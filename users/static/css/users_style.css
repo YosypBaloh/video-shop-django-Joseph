@@ -45,39 +45,3 @@ form button:hover {
 hr {
     margin: 10px 0;
 }
-
-/* users_style.css (vagy main.css) */
-
-.messages-container {
-    max-width: 700px;
-    margin: 20px auto; /* Középre igazítás */
-    padding: 0 10px;
-}
-
-.alert {
-    padding: 15px;
-    margin-bottom: 15px;
-    border: 1px solid transparent;
-    border-radius: 4px;
-    font-weight: bold;
-}
-
-.success {
-    color: #3c763d;
-    background-color: #dff0d8;
-    border-color: #d6e9c6;
-}
-
-.error, .danger {
-    color: #a94442;
-    background-color: #f2dede;
-    border-color: #ebccd1;
-}
-
-
-.site-content {
-    max-width: 700px;
-    margin: 50px auto 20px auto;
-    padding: 20px;
-    flex-grow: 1;
-}

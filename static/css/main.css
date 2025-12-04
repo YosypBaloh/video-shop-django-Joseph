@@ -8,12 +8,12 @@
 
 
 html {
-    min-height: 100%; 
-    background: #85BB65; 
+    min-height: 100%;
+    background: #85BB65;
 }
 
 body {
-    min-height: 100vh; 
+    min-height: 100vh;
     display:flex;
     flex-direction: column;
     background: #85BB65;
@@ -37,8 +37,10 @@ header nav a:hover {
 }
 
 .container {
-    width: 1258px;
+    max-width: 1258px;
+    width: 100%;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 header.container {
@@ -140,4 +142,3 @@ footer {
     padding-bottom: 100px;
     text-align: center;
 }
-

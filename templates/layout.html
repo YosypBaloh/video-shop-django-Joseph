@@ -1,18 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
 {% load static %}
 <html lang="hu">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>{{  title  }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} | Metszés mindenkinek</title>
+
     <link rel="stylesheet" href="{% static 'css/main.css' %}">
     <link rel="stylesheet" href="{% static 'css/users_style.css' %}">
-
 </head>
 <body>
-    <header class="container">
+
+     <header class="container">
         <span class="logo"> Metszés mindenkinek </span>
         <nav>
             <a href="{% url 'home' %}">Főoldal</a>
@@ -27,23 +26,24 @@
         </nav>
     </header>
 
-    <div class="site-content">
-
+    <div class="message-container">
         {% if messages %}
-            <div class="messages-container">
             {% for message in messages %}
-                <div class="alert alert-{{ message.tags }} {{ message.tags }}">
+                <div class="alert alert-{{ message.tags }}">
                     {{ message }}
                 </div>
             {% endfor %}
-            </div>
         {% endif %}
-
-        {%  block main %}
-        {%  endblock %}
-
     </div>
 
-    <footer> Minden jog fenntartva </footer>
+    <main class="site-content">
+        {% block main %}
+        {% endblock main %}
+    </main>
+
+    <footer>
+        <p>Minden jog fenntartva</p>
+    </footer>
+
 </body>
 </html>
