@@ -13,15 +13,23 @@
     </div>
 
     <div class="aside">
-    <h1>A kurzus leirása</h1>
-    <p>{{  object.desc  }}</p>
+        <h1>A kurzus leirása</h1>
+        <p>{{  object.desc  }}</p>
 
-        <ul>
-            {% for el in lessons %}
-                <li><a href="{{ el.get_absolute_url }}">{{ el.title }}</a></li>
-            {% endfor %}
-        </ul>
+        {% if object.is_free == False and user.is_authenticated == False %}
+        <p>Előszőr <a href="{% url 'reg' %}">regisztrálnia </a>kell</p>
+        {% else %}
+            {% if object.is_free == True or user.profile.account_type == 'full' %}
+                <ul>
+                    {% for el in lessons %}
+                        <li><a href="{{ el.get_absolute_url }}">{{ el.title }}</a></li>
+                    {% endfor %}
+                </ul>
+        {% else %}
 
+             <p>Ez a kurzus csak a <strong>Teljes csomaggal</strong> érhető el.</p>
+            {% endif %}
+        {% endif %}
     </div>
 </div>
 {% endblock %}

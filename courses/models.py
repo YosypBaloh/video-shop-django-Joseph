@@ -8,6 +8,7 @@ class Course(models.Model):
     title = models.CharField('A kurzus neve', max_length=120)
     desc = models.TextField('A kurzus leirása')
     image = models.ImageField('Kép', default='default.png', upload_to='course_images')
+    is_free = models.BooleanField('Ingyenes?', default=True)
 
     def __str__(self):
         return self.title

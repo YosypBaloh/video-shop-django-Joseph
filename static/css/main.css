@@ -58,7 +58,16 @@ header .logo{
 }
 
 header nav a {
-    margin-left: 15px;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    margin-left: 20px;
+    margin-top: 0;
+
+    /* Szöveg stílusa */
+    color: #lightgray;
+    font-weight: 600;
+    text-decoration: none;
 }
 
 .courses{

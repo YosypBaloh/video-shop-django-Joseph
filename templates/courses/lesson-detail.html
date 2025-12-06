@@ -14,10 +14,13 @@
 
     <div class="aside">
     <h1>Videó tanóra - {{ lesson.title }}</h1>
+
+    {% if object.is_free == True or user.profile.account_type == 'full' %}
     <p>{{ lesson.desc }}</p>
-
-
     <iframe width="560" height="315" src="https://www.youtube.com/embed/{{ lesson.video }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    {% else %}
+    <p>Ez a kurzus csak a <strong>Teljes csomaggal</strong> érhető el.</p>
+    {% endif %}
     </div>
 </div>
 {% endblock %}

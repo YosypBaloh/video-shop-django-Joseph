@@ -2,6 +2,11 @@ from django.db import models
 from django.contrib.auth.models import User
 from PIL import Image
 
+TYPE_ACCOUNT = (
+    ('full', 'Teljes csomag'),
+    ('free', 'Ingyenes csomag')
+)
+
 class Profile(models.Model):
     user = models.OneToOneField(
         User,
@@ -12,6 +17,11 @@ class Profile(models.Model):
     img = models.ImageField('Profilkép', 
         default='user_profileimages/default.png', 
         upload_to='user_profileimages')
+
+    account_type = models.CharField(verbose_name='Fiók típus',
+        choices=TYPE_ACCOUNT,
+        default='free',
+        max_length=30)
 
     def __str__(self):
         return f'Felhasználói profil {self.user.username}'
