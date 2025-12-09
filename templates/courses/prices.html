@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+<div class="form-section container">
+     {% if user.is_authenticated == False or user.profile.account_type == 'free' %}
+    <h1>Vásároljon teljes feliratkozási csomagot! =) </h1>
+    <p>A feliratkozás hozzáférést biztosít az összes fizetett kurzushoz!</p>
+
+    <button>Vásároljon csomagot (28$)</button>
+    {% else %}
+    <p>Ön teljes csomaggal rendelkezik</p>
+    {% endif %}
+</div>
+
+{%  endblock  %}

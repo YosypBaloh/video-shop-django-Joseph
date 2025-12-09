@@ -1,6 +1,11 @@
+from django.shortcuts import render
 from django.views.generic import ListView, DetailView
 
 from .models import Course, Lesson
+
+
+def pricesPage(request):
+    return render(request, 'courses/prices.html', {'title':'Áraink'})
 
 
 class HomePage(ListView):
