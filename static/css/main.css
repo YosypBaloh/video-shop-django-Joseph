@@ -147,21 +147,22 @@ header nav a {
 }
 
 .form-section button {
-    display: inline-block;
-    padding: 10px 12px;
-    border-radius: 5px;
-    background: #13500f;
-    color: #fff;
-    border: none;
-    cursor: pointer;
-    transition: transform 500ms ease;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 600;
-    font-size: 14px;
-    margin-top: 15px;
+display: block
+padding: 10px 12px;
+border-radius: 5px;
+background: transparent;
+color: inherit;
+border: none;
+cursor: pointer;
+transition: transform 500ms ease;
+font-family: 'Montserrat', sans-serif;
+font-weight: inherit;
+font-size: inherit;
+transition: transform 500ms ease;
+
 }
 
-.form-section button:hover {
+.form-section a:hover {
     transform: scale(1.1);
 }
 

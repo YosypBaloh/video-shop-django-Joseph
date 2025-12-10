@@ -1,11 +1,31 @@
 from django.shortcuts import render
 from django.views.generic import ListView, DetailView
-
 from .models import Course, Lesson
+from cloudipsp import Api, Checkout
+import time
+import json
 
+secret_key = 'test'
+
+def callback_payment(request):
+    if request.method == 'POST':
+        data = json.load(request.POST)
+
+        print(data)
 
 def pricesPage(request):
-    return render(request, 'courses/prices.html', {'title':'Áraink'})
+    api = Api(merchant_id=1396424,
+              secret_key=secret_key)
+    checkout = Checkout(api=api)
+    data = {
+        "currency": "USD",
+        "amount": 2800,
+        "order_desc":"Teljes feliratkozás vásárlása az oldalon",
+        "order_id": str(time.time()),
+        "merchant_data":'example@jokaavto.com'
+    }
+    url = checkout.url(data).get('checkout_url')
+    return render(request, 'courses/prices.html', {'title':'Áraink','url': url})
 
 
 class HomePage(ListView):
